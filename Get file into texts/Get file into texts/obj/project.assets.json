@@ -101,23 +101,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\rizve\\.nuget\\packages\\": {},
+    "C:\\Users\\Rizvi\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\.NanoSoft\\SDF_Works\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
+      "projectUniqueName": "D:\\Rizve Ahmad\\WPF_File_Processor\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
       "projectName": "Get file into texts",
-      "projectPath": "D:\\.NanoSoft\\SDF_Works\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
-      "packagesPath": "C:\\Users\\rizve\\.nuget\\packages\\",
-      "outputPath": "D:\\.NanoSoft\\SDF_Works\\Get file into texts\\Get file into texts\\obj\\",
+      "projectPath": "D:\\Rizve Ahmad\\WPF_File_Processor\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
+      "packagesPath": "C:\\Users\\Rizvi\\.nuget\\packages\\",
+      "outputPath": "D:\\Rizve Ahmad\\WPF_File_Processor\\Get file into texts\\Get file into texts\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\rizve\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Rizvi\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -126,6 +126,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -144,7 +145,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0-windows7.0": {
@@ -174,7 +175,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

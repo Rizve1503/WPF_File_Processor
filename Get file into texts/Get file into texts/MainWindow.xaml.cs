@@ -14,10 +14,16 @@ namespace Get_file_into_texts
     {
         public MainWindow()
         {
-            InitializeComponent();
-            foreach (object item in fileTypesListBox.Items)
+            // Load the XAML manually so this code-behind does not rely on generated fields
+            System.Windows.Application.LoadComponent(this, new Uri("/Get file into texts;component/mainwindow.xaml", UriKind.Relative));
+
+            var fileTypesListBoxLocal = this.FindName("fileTypesListBox") as ListBox;
+            if (fileTypesListBoxLocal != null)
             {
-                fileTypesListBox.SelectedItems.Add(item);
+                foreach (object item in fileTypesListBoxLocal.Items)
+                {
+                    fileTypesListBoxLocal.SelectedItems.Add(item);
+                }
             }
         }
 
@@ -28,7 +34,11 @@ namespace Get_file_into_texts
             var result = dialog.ShowDialog();
             if (result == System.Windows.Forms.DialogResult.OK && !string.IsNullOrWhiteSpace(dialog.SelectedPath))
             {
-                folderPathTextBox.Text = dialog.SelectedPath;
+                var folderPathTb = this.FindName("folderPathTextBox") as TextBox;
+                if (folderPathTb != null)
+                {
+                    folderPathTb.Text = dialog.SelectedPath;
+                }
             }
         }
 
@@ -37,18 +47,31 @@ namespace Get_file_into_texts
             var dialog = new SaveFileDialog { Filter = "Text Files (*.txt)|*.txt|All Files (*.*)|*.*", DefaultExt = ".txt" };
             if (dialog.ShowDialog() == true)
             {
-                outputFileTextBox.Text = dialog.FileName;
+                var outputFileTb = this.FindName("outputFileTextBox") as TextBox;
+                if (outputFileTb != null)
+                {
+                    outputFileTb.Text = dialog.FileName;
+                }
             }
         }
 
         private void processButton_Click(object sender, RoutedEventArgs e)
         {
-            string folderPath = folderPathTextBox.Text;
-            string outputFile = outputFileTextBox.Text;
-            List<string> fileTypes = fileTypesListBox.SelectedItems.Cast<ListBoxItem>() 
-                                                        .Select(item => item.Content.ToString().ToLower())
-                                                        .ToList();
+            var folderPathTb = this.FindName("folderPathTextBox") as TextBox;
+            var outputFileTb = this.FindName("outputFileTextBox") as TextBox;
+            var fileTypesListBoxLocal = this.FindName("fileTypesListBox") as ListBox;
+
+            string folderPath = folderPathTb?.Text ?? string.Empty;
+            string outputFile = outputFileTb?.Text ?? string.Empty;
+            List<string> fileTypes = new List<string>();
+            if (fileTypesListBoxLocal != null)
+            {
+                fileTypes = (fileTypesListBoxLocal.SelectedItems?.Cast<ListBoxItem>() ?? Enumerable.Empty<ListBoxItem>())
+                                    .Select(item => item.Content.ToString().ToLower())
+                                    .ToList();
+            }
             string excludePattern = @"\\bin\\|\\obj\\|\\JS\\|Migrations|Imports|Tools|Scripts|node_modules|packages";
+            bool processAllFiles = fileTypes.Contains("all files");
 
             try
             {
@@ -59,7 +82,9 @@ namespace Get_file_into_texts
                 }
 
                 var files = Directory.GetFiles(folderPath, "*.*", SearchOption.AllDirectories)
-                    .Where(f => fileTypes.Any(ext => f.EndsWith(ext, StringComparison.OrdinalIgnoreCase)) && !Regex.IsMatch(f, excludePattern))
+                    .Where(f => (processAllFiles || fileTypes.Any(ext => f.EndsWith(ext, StringComparison.OrdinalIgnoreCase))) 
+                                && !Regex.IsMatch(f, excludePattern)
+                                && !Path.GetFileName(f).StartsWith(".")) // Exclude hidden files
                     .ToList();
                 if (File.Exists(outputFile)) File.Delete(outputFile);
                 StringBuilder sb = new StringBuilder();
@@ -69,6 +94,9 @@ namespace Get_file_into_texts
                 {
                     sb.AppendLine(); 
                     sb.AppendLine("--------------Path:" + file.Replace(folderPath, "") + "----------------");
+                    sb.AppendLine(" ``` ");
+                    sb.AppendLine(); 
+
                     try
                     {
                         var txt = Regex.Replace(File.ReadAllText(file), "[\\t ]{2,}", " ");
@@ -77,8 +105,13 @@ namespace Get_file_into_texts
                         txt = Regex.Replace(txt, "\\n \\r", "");
                         sb.Append(txt);
                         sb.AppendLine(); 
-                        logTextBox.AppendText($"{file}{Environment.NewLine}");
-
+                        var logTextBoxLocal = this.FindName("logTextBox") as TextBox;
+                        if (logTextBoxLocal != null)
+                        {
+                            logTextBoxLocal.AppendText($"{file}{Environment.NewLine}");
+                        }
+                        sb.AppendLine(); 
+                        sb.AppendLine(" ``` ");
                     }
                     catch (Exception ex)
                     {

@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "d+SwG+2vreA=",
+  "dgSpecHash": "IzzaP2AvYdI=",
   "success": true,
-  "projectFilePath": "D:\\.NanoSoft\\SDF_Works\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
+  "projectFilePath": "D:\\Rizve Ahmad\\WPF_File_Processor\\Get file into texts\\Get file into texts\\Get file into texts.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\rizve\\.nuget\\packages\\microsoft-windowsapicodepack-core\\1.1.5\\microsoft-windowsapicodepack-core.1.1.5.nupkg.sha512",
-    "C:\\Users\\rizve\\.nuget\\packages\\microsoft-windowsapicodepack-shell\\1.1.5\\microsoft-windowsapicodepack-shell.1.1.5.nupkg.sha512"
+    "C:\\Users\\Rizvi\\.nuget\\packages\\microsoft-windowsapicodepack-core\\1.1.5\\microsoft-windowsapicodepack-core.1.1.5.nupkg.sha512",
+    "C:\\Users\\Rizvi\\.nuget\\packages\\microsoft-windowsapicodepack-shell\\1.1.5\\microsoft-windowsapicodepack-shell.1.1.5.nupkg.sha512"
   ],
   "logs": []
 }

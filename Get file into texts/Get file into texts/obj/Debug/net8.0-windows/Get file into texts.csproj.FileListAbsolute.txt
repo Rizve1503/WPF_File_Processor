@@ -44,3 +44,27 @@ D:\.NanoSoft\SDF_Works\Get file into texts\Get file into texts\obj\Debug\net8.0-
 D:\.NanoSoft\SDF_Works\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.pdb
 D:\.NanoSoft\SDF_Works\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.genruntimeconfig.cache
 D:\.NanoSoft\SDF_Works\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\ref\Get file into texts.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Get file into texts.exe
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Get file into texts.deps.json
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Get file into texts.runtimeconfig.json
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Get file into texts.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Get file into texts.pdb
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.Shell.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.csproj.AssemblyReference.cache
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\App.g.cs
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts_MarkupCompile.cache
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.g.resources
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.AssemblyInfoInputs.cache
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.AssemblyInfo.cs
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.csproj.CoreCompileInputs.cache
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.sourcelink.json
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file.EF394F55.Up2Date
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\refint\Get file into texts.dll
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.pdb
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\Get file into texts.genruntimeconfig.cache
+D:\Rizve Ahmad\WPF_File_Processor\Get file into texts\Get file into texts\obj\Debug\net8.0-windows\ref\Get file into texts.dll

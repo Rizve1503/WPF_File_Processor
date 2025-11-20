@@ -38,6 +38,7 @@
 
             <TextBlock Grid.Row="2" Grid.Column="0" Text="File Types:" Margin="5"/>
             <ListBox x:Name="fileTypesListBox" Grid.Row="2" Grid.Column="1" Margin="5" SelectionMode="Multiple">
+                <ListBoxItem Content="All Files" FontWeight="Bold"/>
                 <ListBoxItem Content=".cs"/>
                 <ListBoxItem Content=".ts"/>
                 <ListBoxItem Content=".html"/>
